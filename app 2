@@ -1,0 +1,3 @@
+self.addEventListener('fetch', (event) => {
+  // Esto es el motor que permite que tu web se instale como app
+});
